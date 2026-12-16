@@ -49,7 +49,7 @@ install_via_download_tgz()
 # Debian 12 (Bookworm)
 mkdir -p ~/Download
 INSTCMD="apt-get install -y --no-install-recommends --no-install-suggests"
-DEB12_PKGS=(docker.io docker-cli golang jq yq git gh python3-openstackclient)
+DEB12_PKGS=(docker.io docker-cli golang jq yq git gh oras python3-openstackclient python3-octaviaclient)
 DEB12_TGZS=("https://get.helm.sh/helm-v3.20.0-${OS}-${ARCH}.tar.gz")
 DEB12_TCHK=("dbb4c8fc8e19d159d1a63dda8db655f9ffa4aac1b9a6b188b34a40957119b286")
 DEB12_TOLD=("${OS}-${ARCH}/helm")
